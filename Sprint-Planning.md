@@ -1,0 +1,38 @@
+Client - William Hill
+Date - 21/08/23
+## Agenda: Sprint 1 Planning
+
+Welcome to the first sprint planning meeting. The purpose of this meeting is to discuss and plan our first sprint. Our goals for this meeting are:
+
+- To understand the project requirements and goals, including any challenges and risks that may arise.
+- To identify and prioritize tasks for the fourth sprint, taking into account the resources available and any dependencies between tasks.
+- To assign tasks to team members and set deadlines, ensuring that everyone has a clear understanding of their roles and responsibilities.
+
+### Topics
+
+1. Project Overview
+    - Discuss the project goals and requirements in detail, including any specific deliverables or milestones that need to be achieved.
+    - Review the project timeline and milestones, and identify any potential issues or roadblocks that may impact the project's success.
+    - Clarify any questions or concerns that team members may have, and ensure that everyone is on the same page.
+2. Sprint Planning
+    - Identify and prioritize tasks for the first sprint, based on their level of importance and the impact they will have on the project's success.
+    - Estimate the time required for each task, taking into account any potential risks or challenges that may arise.
+    - Assign tasks to team members and set deadlines, making sure that everyone has a clear understanding of what is expected of them and when.
+3. Next Steps
+    - Review the action items and deadlines from the meeting, and ensure that everyone is clear on what they need to do before the next meeting.
+    
+
+### During the meeting:
+
+1. Goals: 
+- We are focusing on the basic ideas of the linked lists implementation.
+- That is to implement insertion, deletion, and traversing.
+1. Sprint Planning:
+- So our client just gave us a whole idea of how he wants our system to be.
+- Implement the basic ideas of insert/delete.
+- Seeing as traversing the LL is quite important for the other tasks, include that as an initial task, even though it is implicit in the other tasks.
+1. Next steps:
+- We can email the clients if more questions arise during the Sprint.
+- The team members didn’t have issues and concerns, if they came up during the Sprint they would be discussed during our daily scrums.
+
+Thank you for attending this meeting. Let's work together to have a successful first sprint and achieve our project goals.
