@@ -2,7 +2,7 @@
 
 Client - William Hill
 Date - 21/08/23
-## Agenda: Sprint 1 Planning
+### Agenda: Sprint 1 Planning
 
 Welcome to the first sprint planning meeting. The purpose of this meeting is to discuss and plan our first sprint. Our goals for this meeting are:
 
@@ -38,3 +38,16 @@ Welcome to the first sprint planning meeting. The purpose of this meeting is to 
 - The team members didn’t have issues and concerns, if they came up during the Sprint they would be discussed during our daily scrums.
 
 Thank you for attending this meeting. Let's work together to have a successful first sprint and achieve our project goals.
+
+###Daily Scrums:
+
+[meeting notes](https://docs.google.com/document/d/1_kSVhk5Nbs8G72Zt9GkmDUA1HC_xgclbwdSuakxzVuY/edit#heading=h.wnosqllrefce)
+
+###Backslog refinement:
+
+[meeting notes](https://docs.google.com/document/d/1_kSVhk5Nbs8G72Zt9GkmDUA1HC_xgclbwdSuakxzVuY/edit#heading=h.wnosqllrefce)
+###Sprint review:
+
+###Sprint Retrosprctive:
+
+[meeting notes](https://docs.google.com/document/d/1_kSVhk5Nbs8G72Zt9GkmDUA1HC_xgclbwdSuakxzVuY/edit#heading=h.wnosqllrefce)
