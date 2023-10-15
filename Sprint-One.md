@@ -39,15 +39,16 @@ Welcome to the first sprint planning meeting. The purpose of this meeting is to 
 
 Thank you for attending this meeting. Let's work together to have a successful first sprint and achieve our project goals.
 
-###Daily Scrums:
+##Daily Scrums:
 
 [meeting notes](https://docs.google.com/document/d/1_kSVhk5Nbs8G72Zt9GkmDUA1HC_xgclbwdSuakxzVuY/edit#heading=h.wnosqllrefce)
 
-###Backslog refinement:
+##Backslog refinement:
 
 [meeting notes](https://docs.google.com/document/d/1_kSVhk5Nbs8G72Zt9GkmDUA1HC_xgclbwdSuakxzVuY/edit#heading=h.wnosqllrefce)
-###Sprint review:
 
-###Sprint Retrosprctive:
+##Sprint review:
+
+##Sprint Retrosprctive:
 
 [meeting notes](https://docs.google.com/document/d/1_kSVhk5Nbs8G72Zt9GkmDUA1HC_xgclbwdSuakxzVuY/edit#heading=h.wnosqllrefce)
