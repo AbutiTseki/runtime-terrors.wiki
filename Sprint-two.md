@@ -1,0 +1,39 @@
+### Sprint 2 Planning Meeting Notes
+**Date:** 22/09/23
+
+### Agenda:
+1. Review William's email and the project's current status.
+2. Discuss the objectives and tasks for Sprint 2.
+3. Allocate responsibilities and set deadlines.
+4. Identify potential challenges and risks.
+
+### Meeting Notes:
+
+#### Objectives for Sprint 2 (As per William's Email):
+
+- **Head Pointer**: Add the head pointer, which is implicit and needed for proper interactivity.
+- **User Interaction**: Enable users to manually insert and delete nodes by updating pointers themselves.
+- **Interactivity Enhancement**: Make interactivity as general as possible for future features like node swapping.
+- **Error Checking**: Introduce error checking for pointer updates to ensure they are done in the correct order.
+- **Future Consideration**: Keep in mind the support for a tail pointer and a doubly linked list for future sprints.
+
+#### Task Allocation (Sprint 2):
+
+- **Head Pointer**: [Team Member 1]
+- **User Interaction**: [Your Name]
+- **Interactivity Enhancement**: [Team Member 2]
+- **Error Checking**: [Team Member 3]
+- **Future Consideration**: [Team Member 4]
+
+#### Potential Challenges and Risks (Sprint 2):
+
+- Ensuring that user interaction works smoothly without errors.
+- Designing interactivity to accommodate future features while maintaining simplicity.
+- Implementing error checking in pointer updates effectively.
+
+### Next Steps:
+
+1. Participants will begin working on their respective tasks for Sprint 2.
+2. Regular client communication and feedback gathering will be maintained to streamline client input processes.
+
+The team aims to apply the lessons learned from Sprint 1 and continue improving the project in Sprint 2, while also considering future requirements. Thank you, everyone, for your dedication and hard work.
