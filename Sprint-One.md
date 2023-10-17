@@ -3,10 +3,15 @@
 Client - William Hill
 Date - 21/08/23
 -Nonhlanhla Zwane(Scrum master)
+
 -Aluzuko Mlomo
+
 -Lebohang Tseki
+
 -Thembalami Msimango
+
 -Kholofelo Lekala
+
 -Cwenga Gcolotela
 
 ### Agenda: Sprint 1 Planning
@@ -57,11 +62,17 @@ Thank you for attending this meeting. Let's work together to have a successful f
 ## Sprint review:
 **Date:** 22/09/23
 -Nonhlanhla Zwane(Scrum master)
+
 -Aluzuko Mlomo
+
 -Lebohang Tseki
+
 -Thembalami Msimango
+
 -Kholofelo Lekala
+
 -Cwenga Gcolotela
+
 
 ### Agenda:
 1. Review the outcomes of Sprint 1.
