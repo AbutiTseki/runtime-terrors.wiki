@@ -37,3 +37,32 @@
 2. Regular client communication and feedback gathering will be maintained to streamline client input processes.
 
 The team aims to apply the lessons learned from Sprint 1 and continue improving the project in Sprint 2, while also considering future requirements. Thank you, everyone, for your dedication and hard work.
+
+## Daily Scrums:
+
+[meeting notes](https://docs.google.com/document/d/1_kSVhk5Nbs8G72Zt9GkmDUA1HC_xgclbwdSuakxzVuY/edit#heading=h.wnosqllrefce)
+
+## Backlog refinement:
+
+[meeting notes](https://docs.google.com/document/d/1_kSVhk5Nbs8G72Zt9GkmDUA1HC_xgclbwdSuakxzVuY/edit#heading=h.wnosqllrefce)
+
+## Sprint review:
+**Date:** 31/10/23
+-Nonhlanhla Zwane(Scrum master)
+
+-Aluzuko Mlomo
+
+-Lebohang Tseki
+
+-Thembalami Msimango
+
+-Kholofelo Lekala
+
+-Cwenga Gcolotela
+
+
+### Agenda:
+1. Review the outcomes of Sprint 2.
+2. Discuss what went well and what could be improved.
+3. Identify lessons learned and insights.
+4. Plan for Sprint 3.
