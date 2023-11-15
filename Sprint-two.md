@@ -19,11 +19,11 @@
 
 #### Task Allocation (Sprint 2):
 
-- **Head Pointer**: [Team Member 1]
-- **User Interaction**: [Your Name]
-- **Interactivity Enhancement**: [Team Member 2]
-- **Error Checking**: [Team Member 3]
-- **Future Consideration**: [Team Member 4]
+- **Head Pointer**: [Aluzuko Mlomo]
+- **User Interaction**: [Nonhlanhla Zwane]
+- **Interactivity Enhancement**: [Lebohang Tseki]
+- **Error Checking**: [Kholofelo Lekala and Cwenga Gcolotela]
+- **Future Consideration**: [Thembalami Msimango]
 
 #### Potential Challenges and Risks (Sprint 2):
 
