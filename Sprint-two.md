@@ -66,3 +66,24 @@ The team aims to apply the lessons learned from Sprint 1 and continue improving 
 2. Discuss what went well and what could be improved.
 3. Identify lessons learned and insights.
 4. Plan for Sprint 3.
+
+### Meeting Notes:
+
+#### What Went Well (Sprint 2):
+
+
+#### Challenges and Issues (Sprint 2):
+
+
+
+#### Client Feedback (Sprint 2):
+
+During the client presentation at the end of Sprint 2, the client, William Hill, provided feedback on the project's progress. The feedback was as follows:
+
+
+
+We then proceeded to have Sprint 3 planning.
+
+## Sprint Retrosprctive:
+
+[meeting notes](https://docs.google.com/document/d/1JlA78ofJ7OqiOZyBXagxdAyzEijU_2g5yvpPdD4YRdk/edit#heading=h.vro91bozlnaa)
