@@ -7,5 +7,5 @@ Welcome to the runtime-terrors wiki!
 - [Sprint three](sprint-three)
 - [Sprint four](sprint-four)
 - [UML diagrams](uml-diagrams)
-- [Design](design)
+- [Design and Architecture](design-and-architecture)
 
