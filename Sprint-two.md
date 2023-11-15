@@ -40,11 +40,11 @@ The team aims to apply the lessons learned from Sprint 1 and continue improving 
 
 ## Daily Scrums:
 
-[meeting notes](https://docs.google.com/document/d/1_kSVhk5Nbs8G72Zt9GkmDUA1HC_xgclbwdSuakxzVuY/edit#heading=h.wnosqllrefce)
+[meeting notes](https://docs.google.com/document/d/1JlA78ofJ7OqiOZyBXagxdAyzEijU_2g5yvpPdD4YRdk/edit#heading=h.s4win84nyb14)
 
 ## Backlog refinement:
 
-[meeting notes](https://docs.google.com/document/d/1_kSVhk5Nbs8G72Zt9GkmDUA1HC_xgclbwdSuakxzVuY/edit#heading=h.wnosqllrefce)
+[meeting notes](https://docs.google.com/document/d/1JlA78ofJ7OqiOZyBXagxdAyzEijU_2g5yvpPdD4YRdk/edit#heading=h.s4win84nyb14)
 
 ## Sprint review:
 **Date:** 31/10/23
