@@ -10,13 +10,13 @@
 
 #### Objectives for Sprint 3:
 
--Viewing Completed Quizzes and Final Marks
--Generating Feedback for Quizzes
--Editing Quiz Information
--Viewing Available Quizzes
--Accessing Quiz Questions
--Scoring System for Adding and Removing Nodes
--Add instructions for the node graph
+- Viewing Completed Quizzes and Final Marks
+- Generating Feedback for Quizzes
+- Editing Quiz Information
+- Viewing Available Quizzes
+- Accessing Quiz Questions
+- Scoring System for Adding and Removing Nodes
+- Add instructions for the node graph
 
 #### Potential Challenges and Risks (Sprint 2):
 
