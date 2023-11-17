@@ -2,7 +2,7 @@
 
 - The **process view** is concerned with the dynamic aspects of the system, explaining the system processes and how they communicate
 - Represented by the activity diagram
-[Activity diagram](https://github.com/AbutiTseki/runtime-terrors/blob/main/Diagrams/activity.drawio.svg)
+![Alt Text](https://github.com/AbutiTseki/runtime-terrors/blob/main/Diagrams/activity.drawio.svg)
 
 ### Deployment diagram
 
