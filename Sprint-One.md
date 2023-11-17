@@ -73,6 +73,7 @@ Thank you for attending this meeting. Let's work together to have a successful f
 
 -Cwenga Gcolotela
 
+Client - William Hill
 
 ### Agenda:
 1. Review the outcomes of Sprint 1.
