@@ -1,5 +1,18 @@
 ### Sprint 3 Planning Meeting Notes
 **Date:** 31/10/23
+-Nonhlanhla Zwane(Scrum master)
+
+-Aluzuko Mlomo
+
+-Lebohang Tseki
+
+-Thembalami Msimango
+
+-Kholofelo Lekala
+
+-Cwenga Gcolotela
+
+- William Hill(client)
 
 ### Agenda:
 1. Discuss the objectives and tasks for Sprint 3.
@@ -54,28 +67,7 @@ The team aims to apply the lessons learned from Sprint 2 and continue improving 
 
 -Cwenga Gcolotela
 
-
-### Agenda:
-1. Review the outcomes of Sprint 3.
-2. Discuss what went well and what could be improved.
-3. Identify lessons learned and insights.
-
-### Meeting Notes:
-
-Successfully implemented viewing completed quizzes, feedback generation, and visualization of memory loss in the linked list.
-User interaction features, including node insertion and deletion, were completed as per user stories.
-The groundwork for future enhancements, such as a scoring system, was established.
-
-## Sprint Review:
-**Date:** 16/11/23
-
-### Attendees:
-- Nonhlanhla Zwane (Scrum Master)
-- Aluzuko Mlomo
-- Lebohang Tseki
-- Thembalami Msimango
-- Kholofelo Lekala
-- Cwenga Gcolotela
+- William Hill(client)
 
 ### Agenda:
 1. Review the outcomes of Sprint 3.
