@@ -29,4 +29,3 @@ between a role and a system to achieve some goal
 
 ![Alt Text](https://github.com/AbutiTseki/runtime-terrors/blob/main/Diagrams/use%20case%20diagram.svg)
 
-### State diagram
