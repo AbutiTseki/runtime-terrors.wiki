@@ -2,41 +2,35 @@
 **Date:** 31/10/23
 
 ### Agenda:
-1. Review William's email and the project's current status.
-2. Discuss the objectives and tasks for Sprint 2.
-3. Allocate responsibilities and set deadlines.
-4. Identify potential challenges and risks.
+1. Discuss the objectives and tasks for Sprint 3.
+2. Allocate responsibilities and set deadlines.
+3. Identify potential challenges and risks.
 
 ### Meeting Notes:
 
-#### Objectives for Sprint 2 (As per William's Email):
+#### Objectives for Sprint 3:
 
-- **Head Pointer**: Add the head pointer, which is implicit and needed for proper interactivity.
-- **User Interaction**: Enable users to manually insert and delete nodes by updating pointers themselves.
-- **Interactivity Enhancement**: Make interactivity as general as possible for future features like node swapping.
-- **Error Checking**: Introduce error checking for pointer updates to ensure they are done in the correct order.
-- **Future Consideration**: Keep in mind the support for a tail pointer and a doubly linked list for future sprints.
-
-#### Task Allocation (Sprint 2):
-
-- **Head Pointer**: [Aluzuko Mlomo]
-- **User Interaction**: [Nonhlanhla Zwane]
-- **Interactivity Enhancement**: [Lebohang Tseki]
-- **Error Checking**: [Kholofelo Lekala and Cwenga Gcolotela]
-- **Future Consideration**: [Thembalami Msimango]
+-Viewing Completed Quizzes and Final Marks
+-Generating Feedback for Quizzes
+-Editing Quiz Information
+-Viewing Available Quizzes
+-Accessing Quiz Questions
+-Scoring System for Adding and Removing Nodes
+-Add instructions for the node graph
 
 #### Potential Challenges and Risks (Sprint 2):
 
 - Ensuring that user interaction works smoothly without errors.
+- Ensuring that lecture and student interface works smoothly without errors.
 - Designing interactivity to accommodate future features while maintaining simplicity.
-- Implementing error checking in pointer updates effectively.
+- Implementing feature to edit questions.
 
 ### Next Steps:
 
 1. Participants will begin working on their respective tasks for Sprint 2.
 2. Regular client communication and feedback gathering will be maintained to streamline client input processes.
 
-The team aims to apply the lessons learned from Sprint 1 and continue improving the project in Sprint 2, while also considering future requirements. Thank you, everyone, for your dedication and hard work.
+The team aims to apply the lessons learned from Sprint 2 and continue improving the project in Sprint 3, while also considering future requirements. Thank you, everyone, for your dedication and hard work.
 
 ## Daily Scrums:
 
