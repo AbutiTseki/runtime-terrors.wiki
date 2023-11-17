@@ -68,16 +68,63 @@ The team aims to apply the lessons learned from Sprint 1 and continue improving 
 
 ### Meeting Notes:
 
+Successfully implemented viewing completed quizzes, feedback generation, and visualization of memory loss in the linked list.
+User interaction features, including node insertion and deletion, were completed as per user stories.
+The groundwork for future enhancements, such as a scoring system, was established.
+
+## Sprint Review:
+**Date:** 16/11/23
+
+### Attendees:
+- Nonhlanhla Zwane (Scrum Master)
+- Aluzuko Mlomo
+- Lebohang Tseki
+- Thembalami Msimango
+- Kholofelo Lekala
+- Cwenga Gcolotela
+
+### Agenda:
+1. Review the outcomes of Sprint 3.
+2. Discuss what went well and what could be improved.
+3. Identify lessons learned and insights.
+
+### Meeting Notes:
+
 #### What Went Well (Sprint 3):
 
+**Feature Implementation:**
+- Successfully implemented viewing completed quizzes, feedback generation, and visualization of memory loss in the linked list.
+- User interaction features, including node insertion and deletion, were completed as per user stories.
+- The groundwork for future enhancements, such as a scoring system, was established.
+
+**Project Design:**
+- The design of the project, including responsiveness, received positive feedback from the team and the client.
+- The project layout and aesthetics were polished, contributing to an improved user experience.
+
+**Collaboration:**
+- The team collaborated effectively, shared knowledge, and supported each other during the sprint.
+- Regular meetings and communication channels facilitated a smooth workflow.
+
+**User-Friendly Features:**
+- Added interactive features to enhance the user experience, such as dynamic updates to the linked list.
 
 #### Challenges and Issues (Sprint 3):
 
+**Client Feedback:**
+- No specific additions were requested, indicating alignment with client expectations.
 
+#### Action Items for Improvement:
+
+**Documentation:**
+- Improve code documentation to enhance understanding for both the team and potential future maintainers.
 
 #### Client Feedback (Sprint 3):
 
 During the client presentation at the end of Sprint 3, the client, William Hill, provided feedback on the project's progress. The feedback was as follows:
+
+During the client presentation at the end of Sprint 3, William Hill expressed satisfaction with the project's progress. He was impressed by the implemented features and did not identify any specific additions required. The client acknowledged the successful completion of user stories, especially highlighting the viewing of completed quizzes, feedback generation, and the implemented visualization of memory loss in the linked list. The polished design and user-friendly features received positive feedback, contributing to an improved user experience. The client appreciated the team's responsiveness to feedback and their commitment to continuous improvement. Overall, William Hill conveyed contentment with the project's current state and expressed eagerness for future enhancement.
+
+The completion of Sprint 3 marks a significant milestone in the project. The team has successfully delivered key features aligning with user stories. Lessons learned from challenges will contribute to the ongoing improvement of development processes. The focus is on planning for future enhancements and ensuring continuous refinement based on user feedback. Appreciation to everyone for their dedication and hard work during this sprint.
 
 ## Sprint Retrosprctive:
 
