@@ -1,4 +1,4 @@
-### Sprint 2 Planning Meeting Notes
+### Sprint 3 Planning Meeting Notes
 **Date:** 31/10/23
 
 ### Agenda:
