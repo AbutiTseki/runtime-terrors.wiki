@@ -1,5 +1,16 @@
 ### Sprint 2 Planning Meeting Notes
 **Date:** 22/09/23
+-Nonhlanhla Zwane(Scrum master)
+
+-Aluzuko Mlomo
+
+-Lebohang Tseki
+
+-Thembalami Msimango
+
+-Kholofelo Lekala
+
+-Cwenga Gcolotela
 
 ### Agenda:
 1. Review William's email and the project's current status.
@@ -60,27 +71,60 @@ The team aims to apply the lessons learned from Sprint 1 and continue improving 
 
 -Cwenga Gcolotela
 
+Client - William Hill
 
-### Agenda:
-1. Review the outcomes of Sprint 2.
-2. Discuss what went well and what could be improved.
-3. Identify lessons learned and insights.
-4. Plan for Sprint 3.
+**Agenda:**
+1. Present the completed project to the client.
+2. Receive feedback and discuss any requested adjustments.
+3. Reflect on the sprint's achievements and areas for improvement.
 
-### Meeting Notes:
+**Review Notes:**
 
-#### What Went Well (Sprint 2):
+#### Project Presentation:
 
+1. **Completed Features:**
+   - Successfully showcased the implemented head pointer, enabling a well-structured linked list.
+   - Demonstrated user interaction features, including manual node insertion and deletion.
+   - Discussed the groundwork for future enhancements, such as support for a tail pointer and a doubly linked list.
 
-#### Challenges and Issues (Sprint 2):
+2. **User-Friendly Enhancements:**
+   - Presented interactive features, including dynamic updates to the linked list, improving the overall user experience.
 
+#### Client Feedback:
 
+1. **Positive Feedback:**
+   - The client provided positive feedback on the completed features, acknowledging the successful implementation of core functionalities.
 
-#### Client Feedback (Sprint 2):
+2. **Adjustment Requests:**
+   - The client requested a slight adjustment to enhance user guidance in the user interaction features.
 
-During the client presentation at the end of Sprint 2, the client, William Hill, provided feedback on the project's progress. The feedback was as follows:
+#### Team Reflection:
 
+1. **Achievements:**
+   - Successfully implemented all planned features within the sprint timeline.
+   - Adapted to client feedback during the presentation and promptly addressed adjustment requests.
 
+2. **Collaboration:**
+   - The team continued to collaborate effectively, leveraging each member's strengths to achieve project goals.
+
+#### Areas for Improvement:
+
+1. None so far.
+
+#### Next Steps:
+
+1. **Continuous Improvement:**
+   - The team commits to implementing the action items discussed in the retrospective for continuous improvement.
+
+2. **Sprint 3 Planning:**
+   - Initial discussions about the next sprint were conducted, aligning with the client's email on further project enhancements.
+
+3. **Client Satisfaction:**
+   - Emphasized the commitment to client satisfaction and the importance of refining the project based on their valuable feedback.
+
+#### Conclusion:
+
+The Sprint 2 Review highlighted the successful implementation of key features and positive client feedback. The team acknowledged areas for improvement and committed to incorporating lessons learned into future sprints. The collaborative spirit and adaptability of the team remain strong, ensuring a foundation for continuous improvement and client satisfaction. Thank you to all team members for their dedication and hard work during Sprint 2.
 
 We then proceeded to have Sprint 3 planning.
 
